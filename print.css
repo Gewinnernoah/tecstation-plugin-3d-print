@@ -1,0 +1,4 @@
+.model-wrap { position: relative; border-radius: 12px; overflow: hidden; background: radial-gradient(500px 260px at 50% 30%, #16241e, #0b1210 70%); border: 1px solid var(--border); min-height: 360px; }
+.model-canvas { width: 100%; height: 380px; display: block; touch-action: none; }
+.model-hint { position: absolute; left: 12px; bottom: 10px; font-size: 11px; color: var(--text-faint); background: rgba(7,11,10,.7); padding: 4px 8px; border-radius: 6px; }
+[data-print-drag][draggable="true"] { cursor: grab; }
