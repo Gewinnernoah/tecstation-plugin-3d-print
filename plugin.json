@@ -1,0 +1,12 @@
+{
+  "id": "3d-print",
+  "name": "3D-Druck",
+  "version": "1.0.0",
+  "description": "3D-Druckaufträge, Filamentbestand, Druckerwartung und Modellvorschau mit Kern-APIs und Berechtigungen aus TEC Station.",
+  "author": "TEC Station",
+  "docs": "https://github.com/Gewinnernoah/tecstation-plugin-3d-print#readme",
+  "repository": "https://github.com/Gewinnernoah/tecstation-plugin-3d-print",
+  "permission": "prints.request",
+  "server": "server.js",
+  "client": "client.js"
+}
